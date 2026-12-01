@@ -68,6 +68,8 @@ LinkedIn 360Brew builds an interest graph around your topic DNA over time. Consi
 
 **Interest graph timeline:** ~20 posts to establish, ~50 posts to build, ~100+ to reach "topic authority" where new posts go out-of-network by default.
 
+**Semantic fingerprint (December 2026 confirmation):** LinkedIn's algorithm now uses LLMs to read post *meaning*, not keywords or hashtags. Every post leaves a semantic fingerprint — a content signature that either reinforces or dilutes your topic authority graph. It is not enough to tag `#claudecode`; the substance of the post must be unambiguously within your topic cluster. A useful test: could this post have been written by someone teaching a completely different AI topic? If yes, the semantic fingerprint is weak. Include at least one "semantic anchor" — a specific example, number, or framing that is unambiguously about non-developer practitioners building AI tools.
+
 See [[frameworks/Topic DNA Cultivation]] for the full framework.
 
 ## Dwell Time — The 2026 Ranking Signal

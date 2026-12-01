@@ -49,7 +49,7 @@ tags: [linkedin, content-strategy, schedule, how-to]
 | Format | Engagement | Best For |
 |--------|-----------|----------|
 | PDF carousels | 6.60% (highest) | Tutorials, frameworks — default for Tuesday teaching posts. **Keep to 8–10 slides max** — LinkedIn penalises low completion rates, and readers drop off after slide 10. |
-| Talking-head video | 5.60% (+36% YoY growth) | Demos, stories — keep under 90 seconds for full dwell-time credit; always add captions (2.3x multiplier) |
+| Talking-head video | 5.60% (+36% YoY growth) | Demos, stories — keep under 90 seconds for full dwell-time credit; always add captions (2.3x multiplier). **Shoot portrait (9:16) for full mobile reach multiplier** — landscape loses 30%+ frame on mobile and signals "not built for this platform." |
 | Long-form text | ~2% | Opinions, lessons |
 | Newsletters | Growing | Deep content |
 | Posts with links | ~60% reach penalty | Never — link always in first comment |
