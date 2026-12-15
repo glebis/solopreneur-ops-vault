@@ -44,10 +44,12 @@ Route tasks to the right model by effort level — not every task needs the most
 
 | Task Type | Model | Rationale |
 |-----------|-------|-----------|
-| Architecture decisions, complex frameworks | Claude Opus 4.8 | Maximum reasoning quality |
-| Content drafting, analysis, post writing | Claude Sonnet 4.6 | Best quality/cost balance |
+| Architecture decisions, complex frameworks | Claude Opus 5.5 | Maximum reasoning quality |
+| Content drafting, analysis, post writing | Claude Sonnet 5.5 | Best quality/cost balance |
 | High-volume, structured, repeatable ops | Claude Haiku 5.5 | Fast, cheap, accurate enough |
 | Research, cited sourcing | Perplexity Pro | Real-time web + citations |
+
+> **Updated December 2026:** Model routing updated from Claude 4.x family to Claude 5.5 family (Opus 5.5, Sonnet 5.5). Fable 5.2 and Mythos 5.2 are available for specialized tasks; for general content and strategy work, Sonnet 5.5 remains the best quality/cost balance.
 
 **Budget target:** $50–200/month covers a full solopreneur content stack. Routing tasks to the cheapest capable model keeps costs at the low end of this range.
 
