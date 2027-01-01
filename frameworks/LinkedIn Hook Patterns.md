@@ -144,6 +144,8 @@ LinkedIn's distribution algorithm makes a binary decision within the first **60â
 
 See [[frameworks/First 90 Minutes Method]] for the full framework.
 
+> **Note, January 2027:** Sources still disagree on the exact window (60 min, 90 min, or several hours). The ritual above stays as written because it is correct under every variant. A January 2027 check found no confirmed LinkedIn ranking change since December 2026.
+
 ## See Also
 
 - [[frameworks/LinkedIn Interest Graph]]
